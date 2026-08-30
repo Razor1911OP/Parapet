@@ -1,0 +1,13 @@
+[package]
+name = "backup-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Encrypted backup format for Parapet vaults."
+
+[dependencies]
+parapet-core = { path = "../parapet-core" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+zeroize = { version = "1", features = ["derive"] }

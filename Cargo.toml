@@ -1,0 +1,16 @@
+[workspace]
+resolver = "2"
+members = ["crates/parapet-core", "crates/parapet-cli", "crates/parapet-app", "crates/platform-security", "crates/sync-core", "crates/backup-core", "crates/recovery-core", "crates/portability-core", "crates/parapet-server"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+authors = ["Parapet contributors"]
+repository = "https://github.com/your-org/parapet"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = "symbols"
+panic = "abort"

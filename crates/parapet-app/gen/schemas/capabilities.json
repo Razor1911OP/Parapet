@@ -1,0 +1,1 @@
+{"main-capability":{"identifier":"main-capability","description":"Basic capabilities for the main window. No filesystem, shell, or network access.","local":true,"windows":["main"],"permissions":["core:default"]}}

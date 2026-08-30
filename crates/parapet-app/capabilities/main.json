@@ -1,0 +1,8 @@
+{
+  "identifier": "main-capability",
+  "description": "Basic capabilities for the main window. No filesystem, shell, or network access.",
+  "windows": ["main"],
+  "permissions": [
+    "core:default"
+  ]
+}

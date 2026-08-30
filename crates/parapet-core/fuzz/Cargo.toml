@@ -1,0 +1,13 @@
+[package]
+name = "parapet-core-fuzz"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+parapet-core = { path = ".." }
+libfuzzer-sys = "0.4"
+
+[[bin]]
+name = "fuzz_targets"
+path = "fuzz_targets.rs"

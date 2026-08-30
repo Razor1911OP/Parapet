@@ -1,0 +1,6 @@
+# Linker override for the Windows GNU toolchain (MSYS2 mingw-w64).
+# This target-triple section is only consulted when building for
+# x86_64-pc-windows-gnu, so it is inert on macOS/Linux native builds.
+# Adjust the path if your MSYS2 install lives elsewhere.
+[target.x86_64-pc-windows-gnu]
+linker = "C:/msys64/mingw64/bin/gcc.exe"

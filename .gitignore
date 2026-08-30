@@ -1,0 +1,80 @@
+/target
+Cargo.lock.orig
+*.ppv
+*.ppv.bak
+*.tmp
+.DS_Store
+raw_eff.txt
+
+# Rust
+target/
+Cargo.lock.bak
+
+# Node / frontend
+node_modules/
+dist/
+build/
+.cache/
+.parcel-cache/
+
+# Tauri
+src-tauri/target/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test / fuzz artifacts
+fuzz/artifacts/
+fuzz/corpus/
+coverage/
+*.profraw
+*.gcda
+*.gcno
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Local vault/test secrets
+*.pvault
+*.vault
+*.backup
+*.recovery
+*.secret
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Generated documentation/artifacts
+generated/
+artifacts/
+
+target/
+frontend/node_modules/
+frontend/dist/
+
+test_out.txt
+test_err.txt
+
+.env
+.env.*
+!.env.example
+
+*.pvault
+*.vault
+*.backup
+*.recovery
+*.secret
+*.key

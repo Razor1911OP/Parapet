@@ -1,0 +1,15 @@
+[package]
+name = "parapet-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Parapet command-line interface: generate, analyze, and vault."
+
+[[bin]]
+name = "parapet"
+path = "src/main.rs"
+
+[dependencies]
+parapet-core = { path = "../parapet-core" }
+clap = { version = "4", features = ["derive"] }
+rpassword = "7"

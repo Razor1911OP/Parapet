@@ -1,0 +1,39 @@
+[package]
+name = "parapet-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Parapet desktop application (Tauri)"
+default-run = "parapet-app"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+parapet-core = { path = "../parapet-core" }
+platform-security = { path = "../platform-security" }
+backup-core = { path = "../backup-core" }
+portability-core = { path = "../portability-core" }
+# `common-controls-v6` is deliberately disabled: it makes muda statically import
+# `TaskDialogIndirect` from comctl32.dll v6 (side-by-side). The packaged app
+# embeds a v6 manifest via tauri-build so it works there, but cargo test
+# binaries have no manifest and fail to even load on Windows
+# (STATUS_ENTRYPOINT_NOT_FOUND). Without the feature, muda uses MessageBoxW,
+# which is available in comctl32 v5 on every Windows version.
+tauri = { version = "2", default-features = false, features = [
+    "wry",
+    "compression",
+    "dynamic-acl",
+    "x11",
+    "dbus",
+] }
+tauri-plugin-dialog = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+parking_lot = "0.12"
+hex = "0.4"
+
+[features]
+default = []
+# Enable devtools in development only.
+devtools = ["tauri/devtools"]
